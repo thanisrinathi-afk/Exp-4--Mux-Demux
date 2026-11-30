@@ -35,6 +35,7 @@ module demux1to2 (
 endmodule
 
 
+
 ## **Testbench Program
 module tb4;
     reg  A, B, S, D;
@@ -104,7 +105,7 @@ STEP 2 – Load Synopsys Environment
 source /synopsys/start.sh
 
 STEP 3 – Compile Using VCS
-vcs mux_demux.v mux_demux_tb.v -full64
+vcs mux_demux.v tb4.v -full64
 If compilation is successful, VCS generates the simulation executable:
 simv
 
@@ -148,7 +149,9 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
-<img width="1845" height="1017" alt="Screenshot 2026-11-26 155610" src="https://github.com/user-attachments/assets/93281c1e-2034-4b4d-aa7c-106e80502195" />
+<img width="1841" height="978" alt="1" src="https://github.com/user-attachments/assets/d6c769bb-6fa1-4823-ab9f-a2891513a79a" />
+<img width="1841" height="927" alt="2" src="https://github.com/user-attachments/assets/d9967c9d-3aa9-4a22-8640-40768e233554" />
+<img width="1836" height="954" alt="3" src="https://github.com/user-attachments/assets/733212f0-808d-4552-9ead-e3f41f6f291e" />
 
 
 ## Viva-Voce Questions
